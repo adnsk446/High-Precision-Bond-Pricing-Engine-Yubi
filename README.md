@@ -2,7 +2,7 @@
 
 A deterministic, high-throughput fixed-income valuation engine built for the **Yubi Engineering Campus Challenge (Problem 1)**. It combines 34-digit `Decimal` financial precision for single-bond pricing, Yield-to-Maturity (YTM) root-finding, and issuance elasticity with an $O(1)$-per-bond vectorized `NumPy` kernel capable of valuing millions of bonds per second.
 
-**Candidate:** Shaik Maqil Adnan · **Institution Reg No.:** VIT,Amaravathi | `23BCE8585`  
+**Candidate:** Shaik Maqil Adnan · **Institution | Reg No.:** VIT,Amaravathi | `23BCE8585`  
 **Repository:** https://github.com/adnsk446/High-Precision-Bond-Pricing-Engine-Yubi
 
 ---
