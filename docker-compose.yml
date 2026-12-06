@@ -1,0 +1,14 @@
+services:
+  bond-engine:
+    build:
+      context: .
+    image: yubi-bond-engine:local
+    init: true
+    read_only: true
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=16m
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    restart: "no"
